@@ -1,42 +1,38 @@
 # Hi, I'm İlke 👋
 
-Junior Product Data Analyst who is interested in product analytics and consumer tech.
-I focus on understanding "Why products succeed or fail" by analyzing data around user behavior, adoption and market trends.
+I am a Senior Computer Engineering student dedicated to building Ethical AI solutions. My current focus lies in Large Language Models (LLMs) and Natural Language Processing (NLP), with a specific interest in creating systems that filter manipulation and empower authentic human discourse.
 
 ---
 
 ## 🦾 Skills 
-- Python (Pandas, NumPy)
+- Python
 - SQL
+- AI/ML: LLMs (GPT-4, Llama-3), LangChain, RAG (Retrieval-Augmented Generation), Hugging Face Transformers
+- Web & Tools: Streamlit, Docker, Git, RESTful APIs
+- Core Interests: Computational Social Science, Sentiment Analysis, AI Ethics & Policy
 - Exploratory Data Analysis (EDA)
 - Data Visualization
 - Product Thinking & Metrics
 
 ---
 
-## 🔎 Current Focus
-  I'm currently working on product-focused data analysis projects, including:
+## 🛠️ What I’m Working On
+LLM Optimization: Designing intelligent trigger mechanisms to reduce API latency and computational costs.
 
-📱 **Smartphone Innovation Analysis**
-  Exploring why recent flagship smartphones increasingly feel less innovative from a product and user perspective.
+AI for Social Good: Developing "Project Mirror" to synthesize public sentiment while neutralizing bot-driven disinformation.
 
-🧐 **Foldable Smartphones Adoption**
-  Analyzing market demand and adoption trends of foldable devices.
-
-🎧 **Repetitive Listening in Music Streaming**
-  Researching the phenomena surrounding music users replaying the same songs repeatedly, as well as the various audio features that could contribute to the habituation of listening behaviors.
-
+Privacy-Centric Architecture: Implementing RAM-based data processing to ensure complete user anonymity.
 ---
 
 ## 🤔 What I Care About
-- Consumer Electronics & Mobile Products
-- Product Strategy & Innovation
-- Data-driven product decisions
+
+Ethical AI & Digital Integrity: I believe AI should be a tool for empowerment, not manipulation. My goal is to build transparent systems that protect the "human truth" in an era of deepfakes and bot-driven narratives.
+
+Data Privacy as a Human Right: I strive to design "privacy-by-design" architectures. I believe technology should serve society without compromising the individual’s right to anonymity and digital safety.
+
+Continuous Learning & Knowledge Sharing: I am passionate about the democratization of technology. I believe in open-source collaboration and making complex AI concepts accessible to everyone.
 
 ---
 
-🎓 Computer Engineering student with a growing focus on product analytics.
-
-🐱 **Fun fact:** I occasionally test whether my cat reacts differently to certain songs from my playlists.
-
+Email: ilkecerci18@gmail.com
 
