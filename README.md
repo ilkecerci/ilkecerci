@@ -22,6 +22,7 @@ LLM Optimization: Designing intelligent trigger mechanisms to reduce API latency
 AI for Social Good: Developing "Project Mirror" to synthesize public sentiment while neutralizing bot-driven disinformation.
 
 Privacy-Centric Architecture: Implementing RAM-based data processing to ensure complete user anonymity.
+
 ---
 
 ## 🤔 What I Care About
