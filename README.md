@@ -1,39 +1,21 @@
-# Hi, I'm İlke 👋
+Hi, I'm İlke 👋
 
-I am a Senior Computer Engineering student dedicated to building Ethical AI solutions. My current focus lies in Large Language Models (LLMs) and Natural Language Processing (NLP), with a specific interest in creating systems that filter manipulation and empower authentic human discourse.
+Final-year Computer Engineering student working toward AI/ML engineering. I'm most interested in LLM applications, NLP and responsible AI: systems whose answers people can check, that say "I don't know" instead of guessing, and that are measured rather than assumed to work.
 
----
+Projects
+**EU AI Act RAG Assistant:** Answers questions about the EU AI Act in English or Turkish, only from the text of the regulation, with cited passages and links to the official PDF. Evaluated on a 20-question test set; rebalancing retrieval between recitals and articles raised Hit@5 from 11/17 to 16/17. Python, ChromaDB, multilingual-e5, Groq, FastAPI
+**Cross-Domain Turkish Sentiment Analysis:** Graduation project (team of two). How well Turkish sentiment models trained on one domain (movies, products, hotels, tweets) transfer to the others. BERTurk compared with a logistic regression baseline under three training conditions. Python, Hugging Face Transformers
+**Project Mirror (live demo):** Turns three anonymous opinions on a topic into one first-person summary, keeping inputs in memory only and deleting them after use. Streamlit, Llama 3.1
+Mini Search Engine: Boolean, phrase and ranked retrieval over a small document collection, built from scratch. Python, NLTK
+**Aurora Visibility Analysis:** Weighted scoring and seasonal analysis of aurora observation conditions. Python, SQL, Pandas
+Currently working on 
+A credit risk model with SQL feature engineering, served as an API with FastAPI and Docker
+Graduation project: cross-domain training and evaluation
 
-## 🦾 Skills 
-- Python
-- SQL
-- AI/ML: LLMs (GPT-4, Llama-3), LangChain, RAG (Retrieval-Augmented Generation), Hugging Face Transformers
-- Web & Tools: Streamlit, Docker, Git, RESTful APIs
-- Core Interests: Computational Social Science, Sentiment Analysis, AI Ethics & Policy
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Product Thinking & Metrics
+**Skills**
+Languages and data: Python, SQL, Pandas
+ML and NLP: Hugging Face Transformers, sentence embeddings, retrieval-augmented generation (RAG), LLM evaluation
+Tools: FastAPI, Streamlit, ChromaDB, Git
+Contact
 
----
-
-## 🛠️ What I’m Working On
-LLM Optimization: Designing intelligent trigger mechanisms to reduce API latency and computational costs.
-
-AI for Social Good: Developing "Project Mirror" to synthesize public sentiment while neutralizing bot-driven disinformation.
-
-Privacy-Centric Architecture: Implementing RAM-based data processing to ensure complete user anonymity.
-
----
-
-## 🤔 What I Care About
-
-Ethical AI & Digital Integrity: I believe AI should be a tool for empowerment, not manipulation. My goal is to build transparent systems that protect the "human truth" in an era of deepfakes and bot-driven narratives.
-
-Data Privacy as a Human Right: I strive to design "privacy-by-design" architectures. I believe technology should serve society without compromising the individual’s right to anonymity and digital safety.
-
-Continuous Learning & Knowledge Sharing: I am passionate about the democratization of technology. I believe in open-source collaboration and making complex AI concepts accessible to everyone.
-
----
-
-Email: ilkecerci18@gmail.com
-
+ilkecerci18@gmail.com
