@@ -21,5 +21,4 @@ instead of guessing, and that are measured rather than assumed to work.
 - **ML and NLP:** Hugging Face Transformers, sentence embeddings, retrieval-augmented generation (RAG), LLM evaluation
 - **Tools:** FastAPI, Streamlit, ChromaDB, Git
 ## Contact
- 
 ilkecerci18@gmail.com
